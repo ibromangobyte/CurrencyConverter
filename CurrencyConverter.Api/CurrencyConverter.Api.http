@@ -1,0 +1,13 @@
+@CurrencyConverter.Api_HostAddress = http://localhost:5282
+
+### Test Valid Currency Conversion
+GET {{CurrencyConverter.Api_HostAddress}}/api/convert?input=123.45
+Accept: application/json
+
+### Test Invalid Input Format
+GET {{CurrencyConverter.Api_HostAddress}}/api/convert?input=abc
+Accept: application/json
+
+### Test Out of Range Value
+GET {{CurrencyConverter.Api_HostAddress}}/api/convert?input=999999999999999
+Accept: application/json

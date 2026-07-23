@@ -1,0 +1,6 @@
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Api\wwwroot\index.html
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Api\wwwroot\js\app.js
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Api\wwwroot\css\styles.css
+wwwroot\css\styles.css
+wwwroot\index.html
+wwwroot\js\app.js

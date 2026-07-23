@@ -1,0 +1,11 @@
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\bin\Debug\net10.0\CurrencyConverter.Core.deps.json
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\bin\Debug\net10.0\CurrencyConverter.Core.dll
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\bin\Debug\net10.0\CurrencyConverter.Core.pdb
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\CurrencyConverter.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\CurrencyConverter.Core.AssemblyInfoInputs.cache
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\CurrencyConverter.Core.AssemblyInfo.cs
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\CurrencyConverter.Core.csproj.CoreCompileInputs.cache
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\CurrencyConverter.Core.dll
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\refint\CurrencyConverter.Core.dll
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\CurrencyConverter.Core.pdb
+C:\Users\n9934537\source\repos\CurrencyConverter\CurrencyConverter.Core\obj\Debug\net10.0\ref\CurrencyConverter.Core.dll
