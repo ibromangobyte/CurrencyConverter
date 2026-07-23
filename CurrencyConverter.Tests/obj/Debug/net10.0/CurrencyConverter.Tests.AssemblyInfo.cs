@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CurrencyConverter.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59a8b37709a190f97272b6dc6de6287b20570128")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e80ec33f3d14aa51b7d29e63e8da2658c3f2f370")]
 [assembly: System.Reflection.AssemblyProductAttribute("CurrencyConverter.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CurrencyConverter.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
